@@ -1,2 +1,23 @@
-.idea
+
+# Python
 .venv
+venv
+__pycache__
+pip-selfcheck.json
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+media
+static
+staticfiles
+static_root
+
+# IDEs
+.idea
+.vscode
+
+# Outros
+*.log
+*.DS_Store
